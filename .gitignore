@@ -1,0 +1,8 @@
+/build/
+/build-*/
+/out/
+/cocos2d/
+/.vs/
+*.user
+puzzle2048-v1.dat
+puzzle2048-v1.dat.tmp

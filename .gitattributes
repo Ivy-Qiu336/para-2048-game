@@ -1,2 +1,15 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# 资源与二进制文件不做换行转换，避免损坏
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ttf binary
+*.fnt binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.zip binary
+*.exe binary
+*.dll binary
